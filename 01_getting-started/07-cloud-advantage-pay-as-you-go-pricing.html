@@ -1,11 +1,11 @@
 ﻿
 
 <!doctype html>
-<html lang="en">
+<html lang="fil">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>AWS CLF-C02 Study Guide — 07 Cloud Advantage: Pay-as-you-go Pricing</title>
+  <title>Kapag nagbago ang usage, ano ang nangyayari sa bill? 💳</title>
   <style>
     :root{
       --bg:#ffffff;
@@ -151,124 +151,9 @@
       ul,li{ break-inside: avoid; page-break-inside: avoid; }
     }
   </style>
+<link rel="stylesheet" href="../code-scroll.css" data-code-scroll-assets>
+<script defer src="../code-scroll.js"></script>
+<link rel="stylesheet" href="../taglish-lesson.css">
 </head>
-<body>
-  <div class="page">
-    <header>
-      <p class="kicker">AWS Certified Cloud Practitioner (CLF-C02) • Getting Started</p>
-      <h1>07 — Cloud Advantage: Pay-as-you-go Pricing 💳</h1>
-      <p class="meta">Reviewer / Study Guide (single-column, A4 print-ready)</p>
-    </header>
-
-    <main>
-      <section>
-        <h2>🎯 Lecture Goal</h2>
-        <p>Understand why <strong>pay-as-you-go pricing</strong> is a major cloud advantage, and how it changes costs when your usage is low, average, or spiky.</p>
-        <div class="callout">
-          <p><strong>Big idea ✅</strong> In the cloud, you generally pay for <strong>what you use</strong>, and you don’t pay for resources you’re not using.</p>
-        </div>
-      </section>
-
-      <section>
-        <h2>💳 What “Pay-as-you-go” Means</h2>
-        <p>Pay-as-you-go means your bill is tied to <strong>actual usage</strong>.</p>
-        <ul>
-          <li>🟢 If you have <strong>no usage</strong>, you generally pay <strong>nothing</strong> for those usage-based services.</li>
-          <li>📅 With <strong>average usage</strong>, you get a more predictable monthly cost.</li>
-          <li>📈 With <strong>peak / spiky usage</strong>, you can scale up temporarily and pay more only during that period.</li>
-          <li>📉 When you return to average usage, you return to that lower cost level.</li>
-        </ul>
-        <p class="note">Note: Some AWS services offer other pricing models too (upfront or subscription-style options), but the core cloud idea is still “pay for what you use.”</p>
-      </section>
-
-      <section>
-        <h2>📊 Usage Pattern = Cost Pattern</h2>
-        <div class="grid">
-          <div class="mini">
-            <h3>No usage 💤</h3>
-            <p>If you don’t use the resources/services (usage-based), you typically don’t pay for them.</p>
-          </div>
-          <div class="mini">
-            <h3>Average usage 📅</h3>
-            <p>Stable usage leads to more predictable costs.</p>
-          </div>
-          <div class="mini">
-            <h3>Peak (spiky) usage 📈</h3>
-            <p>Scale up for spikes, then scale down afterward—paying more only when the spike happens.</p>
-          </div>
-        </div>
-        <div class="callout">
-          <p><strong>Simple example 💡</strong> If your website needs 1 server on normal days but 3 servers during a promo event, you can run 3 servers only during the event and drop back to 1 server afterward.</p>
-        </div>
-      </section>
-
-      <section>
-        <h2>🏢 Fixed Costs vs Variable Costs</h2>
-        <p>The lecture explains that cloud pricing often helps companies because it shifts spending:</p>
-        <ul>
-          <li>🏗️ <strong>On-prem data center</strong>: more <strong>fixed costs</strong> (buy hardware, maintain facilities) even if servers are idle.</li>
-          <li>☁️ <strong>Cloud</strong>: more <strong>variable costs</strong> (you pay based on usage).</li>
-        </ul>
-        <div class="mini">
-          <p><strong>Beginner note 💡</strong> “Fixed cost” = you pay regardless of usage. “Variable cost” = you pay more when usage increases and less when it decreases.</p>
-        </div>
-      </section>
-
-      <section>
-        <h2>🏷️ Why Cloud Can Be Cheaper: Economies of Scale</h2>
-        <p>AWS can sometimes offer lower prices because it operates infrastructure for thousands of customers.</p>
-        <ul>
-          <li>📦 AWS buys massive amounts of hardware (servers, storage, networking).</li>
-          <li>💰 Bulk buying enables discounts from hardware vendors.</li>
-          <li>🤝 Customers indirectly benefit from those savings (economies of scale).</li>
-        </ul>
-        <div class="callout">
-          <p><strong>Key takeaway ✅</strong> As an individual company, you usually can’t buy hardware as cheaply as AWS can—so cloud pricing can be competitive.</p>
-        </div>
-      </section>
-
-      <section>
-        <h2>🗂️ Key Terms to Remember</h2>
-        <span class="tag">Pay-as-you-go</span>
-        <span class="tag">Usage-based pricing</span>
-        <span class="tag">Spiky workload</span>
-        <span class="tag">Scale up / down</span>
-        <span class="tag">Fixed costs</span>
-        <span class="tag">Variable costs</span>
-        <span class="tag">Economies of scale</span>
-      </section>
-
-      <section>
-        <h2>✅ Quick Self-Check</h2>
-        <div class="qna">
-          <strong>Q1: What does pay-as-you-go mean?</strong>
-          <p>A: You generally pay only for the resources/services you actually use.</p>
-
-          <strong>Q2: What happens to costs during a usage spike?</strong>
-          <p>A: Costs can increase while you scale up, then drop again when you scale down.</p>
-
-          <strong>Q3: What cost shift does the cloud enable?</strong>
-          <p>A: It often shifts from fixed costs (on-prem) to variable costs (usage-based).</p>
-
-          <strong>Q4: What are economies of scale in this context?</strong>
-          <p>A: AWS buys hardware at huge volumes, gets discounts, and can offer competitive pricing to customers.</p>
-        </div>
-      </section>
-
-      <section>
-        <h2>📝 Clean Summary</h2>
-        <ul>
-          <li>Cloud pricing is typically usage-based: pay only when you use resources.</li>
-          <li>Costs adapt to your usage level (none / average / peak).</li>
-          <li>Cloud can reduce wasted spend on idle resources.</li>
-          <li>AWS economies of scale can contribute to lower prices.</li>
-        </ul>
-      </section>
-
-      <footer>
-        <p><strong>Print tip:</strong> Use your browser Print dialog and select <strong>A4</strong>. This page uses print CSS for clean margins, readable spacing, and safe word-wrapping.</p>
-      </footer>
-    </main>
-  </div>
-</body>
+<body class="tl-lesson"><main class="tl-page"><header class="tl-hero"><p class="tl-eyebrow">AWS · Usage at gastos · Taglish lesson</p><h1>Kapag nagbago ang usage, ano ang nangyayari sa bill? 💳</h1><p>Pay-as-you-go ang isa sa madalas marinig sa cloud. Helpful ito para iugnay ang usage sa spending, pero hindi ito simpleng “walang users, walang bill.” Tingnan natin ang resources na ginagamit at ang pricing rules na kasama nila.</p><div class="tl-tools"><button type="button" onclick="window.print()">Print / Save as PDF</button></div></header><section class="tl-card"><h2>🧮 Usage-based ang pangunahing picture</h2><p>Sa pay-as-you-go model, may singil ayon sa ginamit o pinanatiling resources at sa pricing unit ng service. Maaaring compute time, storage, requests, data transfer, o ibang unit ang basehan.</p><p>May iba ring purchase o commitment models sa ilang services. Kaya kailangang malaman kung ano mismo ang naka-enable at anong pricing model ang sinusundan ng resource.</p></section><section class="tl-card"><h2>📈 Tatlong usage patterns</h2><ul><li><strong>Mababa o walang activity:</strong> maaaring maliit ang usage charges, pero may resources na may costs pa rin dahil nananatili silang provisioned o may stored data.</li><li><strong>Steady usage:</strong> mas madaling mag-estimate kung stable ang workload at resource choices.</li><li><strong>Peak usage:</strong> puwedeng dumami ang resources o requests, kaya puwedeng tumaas ang spending sa panahong iyon.</li></ul><p>Sa example ng lesson, isang server ang ordinaryong need at tatlo sa promo event. Kapag bumalik sa isang server, maaaring bumaba ang compute spending—pero tingnan din ang ibang resources na naiwan.</p></section><section class="tl-card"><h2>🧾 Fixed at variable expenses</h2><p>Sa sariling data center, may malaking hardware at facility spending na kailangang planuhin bago dumating ang actual workload. Sa cloud, may pagkakataong mas maiugnay ang expenses sa resources na ginagamit.</p><p>Hindi ibig sabihin na automatic na mas mura ang bawat cloud design. Kailangan pa rin ang cost estimation, monitoring, at pag-aalis ng resources na hindi na kailangan.</p></section><section class="tl-card"><h2>🏭 Economies of scale</h2><p>Malaking scale ang pinagsasama-samang operations at demand ng cloud provider. Maaari itong makatulong sa pagkuha at pag-operate ng infrastructure sa mas mababang unit cost.</p><p>Concept ito para maunawaan kung bakit may competitive pricing options. Hindi ito garantiya na anumang resource combination ay mas mura kaysa sa lahat ng alternatives.</p></section><section class="tl-card"><h2>☕ Isang importanteng example</h2><p>Ayon sa <a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Stop_Start.html">EC2 stop/start documentation</a>, magkaiba ang pag-stop at pag-delete ng instance. Sa cost review, tingnan pati ang retained storage at iba pang related resources; hindi sapat na wala nang tumatakbong application request.</p><details><summary>Kung walang bumibisita sa website, puwede bang may cloud charges pa rin?</summary><p>Oo. Maaaring may running o provisioned resources, stored data, at ibang billable components kahit walang visitors.</p></details><p>Baon natin: kilalanin ang pricing unit at resource lifecycle. Mas relaxed mag-practice kapag alam mo kung ano ang ginawa, ano ang tumatakbo, at ano ang kailangang linisin pagkatapos.</p></section><footer>☕ Puwedeng mag-pause at bumalik. Gamitin ang Next kapag handa ka na sa susunod na lesson.</footer></main></body>
 </html>

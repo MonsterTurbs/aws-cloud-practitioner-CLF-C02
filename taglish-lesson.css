@@ -1,0 +1,24 @@
+/* Calm, readable lesson prose. Code keeps its own horizontal scrolling. */
+.tl-lesson { color: #25334c; font: 16px/1.8 'Segoe UI',system-ui,sans-serif; background: #fcfbf8; }
+.tl-lesson .tl-page { width: min(100%,900px); margin: 0 auto; padding: clamp(16px,4vw,40px); }
+.tl-lesson .tl-hero { padding: clamp(20px,4vw,32px); border: 1px solid #e9ded2; border-radius: 20px; background: #fff2e8; }
+.tl-lesson .tl-eyebrow { margin: 0 0 8px; color: #665184; font-size: 13px; font-weight: 700; letter-spacing: .04em; }
+.tl-lesson h1 { margin: 0 0 14px; color: #24334d; font-size: clamp(25px,5vw,36px); line-height: 1.3; }
+.tl-lesson h2 { margin: 0 0 12px; color: #246a63; font-size: clamp(20px,4vw,25px); line-height: 1.4; }
+.tl-lesson h3 { color: #384775; line-height: 1.5; }
+.tl-lesson p { margin: 0 0 14px; overflow-wrap: anywhere; }
+.tl-lesson .tl-card { margin: 20px 0; padding: clamp(18px,4vw,28px); background: #fff; border: 1px solid #e2e8ec; border-radius: 16px; box-shadow: 0 4px 16px #25334c05; min-width: 0; }
+.tl-lesson ul,.tl-lesson ol { padding-left: 24px; }
+.tl-lesson li { margin-block: 7px; }
+.tl-lesson .tl-note { border-left: 4px solid #429b85; background: #eff8f4; border-radius: 0 12px 12px 0; padding: 15px 18px; }
+.tl-lesson .tl-tools { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; }
+.tl-lesson button { min-height:44px; border:1px solid #cbd9d4; border-radius:10px; background:#fff; color:#28554d; padding:8px 14px; font:inherit; cursor:pointer; }
+.tl-lesson details { border-top:1px solid #e1e8e5; padding-block:12px; }
+.tl-lesson summary { cursor:pointer; font-weight:600; color:#355d6c; }
+.tl-lesson pre { background:#172237; color:#edf3ff; border:1px solid #30415f; border-radius:12px; padding:18px; font:14px/1.65 Consolas,monospace; }
+.tl-lesson pre code { background:transparent; color:inherit; padding:0; border:0; font:inherit; }
+.tl-lesson :not(pre)>code { background:#eff2f8; color:#324c81; border-radius:4px; padding:2px 5px; }
+.tl-lesson :is(p,li)>code { display:inline; }
+.tl-lesson .tl-card>code { display:block; padding:14px; margin-block:12px; font:14px/1.7 Consolas,monospace; }
+.tl-lesson footer { color:#5b6878; font-size:14px; padding-block:16px; }
+@media print { .tl-lesson { background:#fff; color:#111; } .tl-lesson .tl-tools { display:none; } .tl-lesson .tl-card { box-shadow:none; break-inside:avoid; } }

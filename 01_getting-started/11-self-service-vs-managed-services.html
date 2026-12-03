@@ -1,11 +1,11 @@
 ﻿
 
 <!doctype html>
-<html lang="en">
+<html lang="fil">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>AWS CLF-C02 Study Guide — 11 Self-Service vs Managed Services</title>
+  <title>Alin ang hawak mo, alin ang inaalagaan ng service? 🧰</title>
   <style>
     :root{
       --bg:#ffffff;
@@ -151,118 +151,9 @@
       ul,li{ break-inside: avoid; page-break-inside: avoid; }
     }
   </style>
+<link rel="stylesheet" href="../code-scroll.css" data-code-scroll-assets>
+<script defer src="../code-scroll.js"></script>
+<link rel="stylesheet" href="../taglish-lesson.css">
 </head>
-<body>
-  <div class="page">
-    <header>
-      <p class="kicker">AWS Certified Cloud Practitioner (CLF-C02) • Getting Started</p>
-      <h1>11 — Self-Service vs Managed Services 🧩</h1>
-      <p class="meta">Reviewer / Study Guide (single-column, A4 print-ready)</p>
-    </header>
-
-    <main>
-      <section>
-        <h2>🎯 Lecture Goal</h2>
-        <p>Learn the two broad categories of AWS services used throughout the course: <strong>self-service</strong> services and <strong>managed</strong> services. This mental model helps you reason about AWS offerings and makes exam questions easier.</p>
-        <div class="callout">
-          <p><strong>Big idea ✅</strong> With self-service services, you manage more things yourself. With managed services, AWS manages more of the “hard parts” for you.</p>
-        </div>
-      </section>
-
-      <section>
-        <h2>🧠 Two Main Categories (High-Level)</h2>
-        <div class="grid">
-          <div class="mini">
-            <h3>1) Self-service services 🛠️</h3>
-            <p>You control the environment and configuration. AWS mainly provides the underlying hardware and cloud platform.</p>
-          </div>
-          <div class="mini">
-            <h3>2) Managed services 🤝</h3>
-            <p>AWS takes care of many operational tasks (maintenance, patching, backups, running the service), while you focus on configuration and usage.</p>
-          </div>
-        </div>
-      </section>
-
-      <section>
-        <h2>🛠️ Self-Service Example: EC2 (Virtual Servers)</h2>
-        <p>In the lecture, <strong>EC2</strong> is used as the example of a self-service service.</p>
-        <ul>
-          <li>🖥️ You configure and launch a server (virtual machine).</li>
-          <li>🔐 You connect to it and install any software you want.</li>
-          <li>⚙️ You decide how it’s configured and what workloads run there.</li>
-          <li>🏗️ AWS manages the underlying physical hardware.</li>
-        </ul>
-        <div class="callout">
-          <p><strong>Beginner mental model 💡</strong> EC2 is like renting a computer in the cloud. AWS owns the building and physical server; you control the OS/software inside your “rented computer.”</p>
-        </div>
-      </section>
-
-      <section>
-        <h2>🤝 Managed Services Example: Managed Databases</h2>
-        <p>The lecture contrasts EC2 with <strong>managed database</strong> services.</p>
-        <ul>
-          <li>🧩 You still configure some aspects (settings, capacity, access rules).</li>
-          <li>🩹 AWS handles <strong>patching</strong> the database software.</li>
-          <li>💾 AWS handles <strong>backups</strong> (and often other operational tasks).</li>
-          <li>🧰 AWS runs the database servers behind the scenes.</li>
-        </ul>
-        <div class="mini">
-          <p><strong>Beginner mental model 💡</strong> Managed database = you use the database; AWS operates the database engine like a service.</p>
-        </div>
-      </section>
-
-      <section>
-        <h2>🧩 Mix & Match Services</h2>
-        <p>You are not forced to choose only one category. You can combine both types depending on what you need.</p>
-        <div class="callout">
-          <p><strong>Example 💡</strong> Run your app on EC2 (self-service) while using a managed database (managed). This can reduce operational work while keeping flexibility where you need it.</p>
-        </div>
-      </section>
-
-      <section>
-        <h2>✅ Why This Matters (Course + Exam)</h2>
-        <ul>
-          <li>🧠 Helps you reason about AWS services as you learn more later.</li>
-          <li>📝 Exam questions often test what AWS manages vs what you manage.</li>
-          <li>⚖️ Helps you choose services based on trade-offs: control vs convenience.</li>
-        </ul>
-        <div class="callout">
-          <p><strong>Rule of thumb ✅</strong> Managed services usually reduce your operational work. Self-service usually gives you more control (but more responsibility).</p>
-        </div>
-      </section>
-
-      <section>
-        <h2>🗂️ Key Terms (Exam Focus)</h2>
-        <span class="tag">Self-Service</span>
-        <span class="tag">Managed Service</span>
-        <span class="tag">EC2</span>
-        <span class="tag">Virtual Machine</span>
-        <span class="tag">Patching</span>
-        <span class="tag">Backups</span>
-        <span class="tag">Operations</span>
-      </section>
-
-      <section>
-        <h2>✅ Quick Self-Check</h2>
-        <div class="qna">
-          <strong>Q1: What is the core difference between self-service and managed services?</strong>
-          <p>A: Self-service means you manage more configuration and operations; managed services mean AWS manages more of the operational tasks for you.</p>
-
-          <strong>Q2: Why is EC2 considered self-service?</strong>
-          <p>A: You configure the server, connect to it, and manage the software/workload; AWS mainly manages the underlying hardware.</p>
-
-          <strong>Q3: Give two operational tasks AWS can handle in managed database services.</strong>
-          <p>A: Patching and backups (and running/operating the database server).</p>
-
-          <strong>Q4: Can you combine self-service and managed services?</strong>
-          <p>A: Yes. You can mix and match services based on your needs.</p>
-        </div>
-      </section>
-
-      <footer>
-        <p><strong>Print tip:</strong> Use your browser Print dialog and select <strong>A4</strong>. This page includes print CSS for clean margins, readable spacing, and safe word-wrapping.</p>
-      </footer>
-    </main>
-  </div>
-</body>
+<body class="tl-lesson"><main class="tl-page"><header class="tl-hero"><p class="tl-eyebrow">AWS · Management responsibilities · Taglish lesson</p><h1>Alin ang hawak mo, alin ang inaalagaan ng service? 🧰</h1><p>Helpful ang self-service at managed-service mental model para makita ang tradeoff ng control at operational work. Hindi ito dalawang kahon na sapat na para ipaliwanag ang bawat AWS feature, pero magandang simula sa tamang mga tanong.</p><div class="tl-tools"><button type="button" onclick="window.print()">Print / Save as PDF</button></div></header><section class="tl-card"><h2>🛠️ Kapag mas marami kang control</h2><p>Sa EC2 example ng lecture, ikaw ang pumipili at nagma-manage ng virtual-server environment: operating system, installed software, application, at maraming configuration choices.</p><p>Provider ang may physical hardware responsibilities, pero may guest-OS at application tasks ka pa rin. Parang inuupahang workspace na ikaw ang nag-aayos sa loob.</p></section><section class="tl-card"><h2>🤝 Kapag mas managed ang operations</h2><p>Sa managed database example, may mga operational tasks na hinahawakan ng service, gaya ng supported maintenance at backup capabilities. Nakadepende sa service, settings, at options kung ano mismo ang automated o configurable.</p><p>Ikaw pa rin ang nagdedesisyon sa access, data usage, configuration, at angkop na capacity choices. Hindi ibig sabihin ng “managed” na wala nang customer responsibilities.</p></section><section class="tl-card"><h2>🧩 Puwedeng pagsamahin ang approaches</h2><p>Halimbawa, puwedeng tumakbo ang application sa EC2 habang nasa managed database ang application data. May flexibility sa compute environment, at may ibang operations na ipinapaubaya sa database service.</p><p>Sa pagpili, itanong kung kailangan ang specific control at kung may team/process para sa dagdag na operations. Hindi kailangang piliin ang pinakamaraming knobs kung hindi naman kailangan ng workload.</p></section><section class="tl-card"><h2>☕ Responsibility check</h2><details><summary>Kung managed database ang gamit, puwede na bang pabayaan ang access configuration?</summary><p>Hindi. May customer configuration at data responsibilities pa rin. Alamin ang boundary ng mismong service.</p></details><details><summary>Bakit useful ang ganitong comparison sa review?</summary><p>Natutulungan kang iugnay ang service choice sa control, maintenance, at responsibilities sa halip na service name lang ang kabisaduhin.</p></details><p>Isang tanong ang puwedeng dalhin sa bawat bagong service: “Ano ang minamanage nito para sa akin, at ano ang kailangan ko pa ring alagaan?”</p></section><footer>☕ Puwedeng mag-pause at bumalik. Gamitin ang Next kapag handa ka na sa susunod na lesson.</footer></main></body>
 </html>

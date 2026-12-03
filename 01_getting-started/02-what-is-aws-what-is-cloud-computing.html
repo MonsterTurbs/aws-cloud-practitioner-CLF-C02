@@ -1,9 +1,9 @@
 ﻿<!doctype html>
-<html lang="en">
+<html lang="fil">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>AWS CLF-C02 Study Guide — 02 What is AWS? What is Cloud Computing?</title>
+  <title>Nasaan ang “cloud”? Nasa totoong computers pa rin ☁️</title>
   <style>
     :root{
       --bg:#ffffff;
@@ -143,127 +143,9 @@
       ul,li{ break-inside: avoid; page-break-inside: avoid; }
     }
   </style>
+<link rel="stylesheet" href="../code-scroll.css" data-code-scroll-assets>
+<script defer src="../code-scroll.js"></script>
+<link rel="stylesheet" href="../taglish-lesson.css">
 </head>
-<body>
-  <div class="page">
-    <header>
-      <p class="kicker">AWS Certified Cloud Practitioner (CLF-C02) • Getting Started</p>
-      <h1>02 — What is AWS? What is Cloud Computing? ☁️</h1>
-      <p class="meta">Reviewer / Study Guide (single-column, A4 print-ready)</p>
-    </header>
-
-    <main>
-      <section>
-        <h2>🎯 Lecture Goal</h2>
-        <p>Explain what <strong>AWS</strong> is, define <strong>cloud computing</strong>, and understand the key concepts of <strong>on-demand</strong> access and <strong>pay-as-you-go</strong> pricing.</p>
-        <div class="callout">
-          <p><strong>Big idea ✅</strong> AWS owns and runs the physical infrastructure (data centers + servers). You use that infrastructure through AWS <strong>services</strong>—often with a click or an API call.</p>
-        </div>
-      </section>
-
-      <section>
-        <h2>🏢 What is AWS?</h2>
-        <ul>
-          <li><strong>AWS</strong> stands for <strong>Amazon Web Services</strong>.</li>
-          <li>It is a <strong>subsidiary of Amazon</strong> (the company behind amazon.com).</li>
-          <li>AWS doesn’t sell physical products (books/fridges). It provides <strong>cloud computing services</strong>.</li>
-        </ul>
-      </section>
-
-      <section>
-        <h2>☁️ What is Cloud Computing?</h2>
-        <div class="callout">
-          <p><strong>Cloud computing</strong> is the <strong>on-demand delivery</strong> of IT resources over the internet with <strong>pay-as-you-go</strong> pricing.</p>
-        </div>
-
-        <h3>💳 Pay-as-you-go (simple explanation)</h3>
-        <ul>
-          <li>💸 You pay for the resources you are <strong>using</strong>.</li>
-          <li>🛑 You generally stop paying when you <strong>stop using</strong> a service.</li>
-        </ul>
-      </section>
-
-      <section>
-        <h2>🏗️ How the Cloud Works (Beginner Mental Model)</h2>
-        <ul>
-          <li>🌍 AWS runs <strong>data centers</strong> around the world.</li>
-          <li>🖥️ Data centers contain physical servers and networking equipment.</li>
-          <li>🧑‍💻 As a customer, you typically don’t rent one physical server directly.</li>
-          <li>🧩 Instead, you use <strong>AWS services</strong> built on top of that infrastructure.</li>
-        </ul>
-
-        <div class="mini">
-          <p><strong>“Black box” idea 🧰</strong> You request resources (start a server, create storage, create a database). AWS decides which physical machine will power that request—without you needing to manage the hardware.</p>
-        </div>
-      </section>
-
-      <section>
-        <h2>🧪 Examples Mentioned in the Lecture</h2>
-        <div class="grid">
-          <div class="mini">
-            <h3>1) Virtual Server (EC2 concept) 🖥️</h3>
-            <ul>
-              <li>You rent a <strong>virtual machine</strong> (a “slice” of a server).</li>
-              <li>You choose different sizes/specs based on needs and cost.</li>
-              <li>Useful when you want a server you can configure (OS, software, settings).</li>
-            </ul>
-          </div>
-
-          <div class="mini">
-            <h3>2) AWS Lambda (run code) ⚡</h3>
-            <ul>
-              <li>You upload code and define when it should execute.</li>
-              <li>AWS manages servers, operating system, scaling, and availability.</li>
-              <li>Useful when you want to focus on <strong>code</strong>, not infrastructure.</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section>
-        <h2>✅ Why Cloud is Useful</h2>
-        <ul>
-          <li>⚡ <strong>Fast</strong>: resources are a click/command away.</li>
-          <li>🎛️ <strong>Flexible</strong>: scale up/down and remove resources anytime.</li>
-          <li>🧰 <strong>Less maintenance</strong>: no need to run your own data center or replace failing hardware.</li>
-          <li>💸 <strong>Cost-friendly</strong>: pay only while resources are being used.</li>
-        </ul>
-      </section>
-
-      <section>
-        <h2>🗂️ Key Terms</h2>
-        <span class="tag">AWS</span>
-        <span class="tag">Amazon Web Services</span>
-        <span class="tag">Cloud Computing</span>
-        <span class="tag">On-Demand</span>
-        <span class="tag">Pay-as-you-go</span>
-        <span class="tag">Data Center</span>
-        <span class="tag">IT Resources</span>
-        <span class="tag">Virtual Machine</span>
-        <span class="tag">AWS Lambda</span>
-      </section>
-
-      <section>
-        <h2>✅ Quick Self-Check</h2>
-        <div class="qna">
-          <strong>Q1: What does AWS stand for?</strong>
-          <p>A: Amazon Web Services.</p>
-
-          <strong>Q2: Define cloud computing (1 sentence).</strong>
-          <p>A: On-demand delivery of IT resources over the internet with pay-as-you-go pricing.</p>
-
-          <strong>Q3: Why is the cloud described as a “black box”?</strong>
-          <p>A: You use services and requests; AWS handles the physical machines and infrastructure behind the scenes.</p>
-
-          <strong>Q4: Name two AWS examples from the lecture.</strong>
-          <p>A: Virtual server (EC2 concept) and AWS Lambda.</p>
-        </div>
-      </section>
-
-      <footer>
-        <p><strong>Print tip:</strong> Use your browser Print dialog and select <strong>A4</strong>. This page is designed for clean single-column printing with safe margins and word-wrapping.</p>
-      </footer>
-    </main>
-  </div>
-</body>
+<body class="tl-lesson"><main class="tl-page"><header class="tl-hero"><p class="tl-eyebrow">AWS · Cloud basics · Taglish lesson</p><h1>Nasaan ang “cloud”? Nasa totoong computers pa rin ☁️</h1><p>Kapag narinig ang “cloud,” puwedeng parang mahiwagang lugar sa internet ang naiisip. Mas simple ang starting picture natin: may totoong data centers at hardware, at gumagamit tayo ng services na itinayo sa ibabaw nila.</p><div class="tl-tools"><button type="button" onclick="window.print()">Print / Save as PDF</button></div></header><section class="tl-card"><h2>🏢 Ano ang AWS?</h2><p>Ang AWS ay <strong>Amazon Web Services</strong>, ang cloud services business ng Amazon. Computing services ang pinag-uusapan natin dito—gaya ng servers, storage, at databases—hindi shopping items sa online store.</p><p>May physical infrastructure ang AWS. Bilang customer, karaniwan mong ginagamit ang service interfaces, console, APIs, o tools para humiling ng resources sa halip na ikaw mismo ang mag-ayos ng physical machine.</p></section><section class="tl-card"><h2>🧩 Ano ang cloud computing?</h2><p>Sa lesson, inilalarawan ang cloud computing bilang <strong>on-demand na paggamit ng IT resources sa internet, na may pay-as-you-go pricing</strong>.</p><p>Ang <strong>on-demand</strong> ay may paraan kang humiling ng resource kapag kailangan, halimbawa sa console o API. Ang <strong>pay-as-you-go</strong> ay may singil ayon sa pricing at paggamit ng resource. Hindi ito nangangahulugang pare-pareho ang billing rules ng lahat ng services.</p></section><section class="tl-card"><h2>💳 Isang mahalagang linaw tungkol sa gastos</h2><p>May resources na puwedeng ihinto o alisin kapag hindi na kailangan. Pero ang pag-stop ng isang compute resource ay hindi laging katumbas ng pagkawala ng lahat ng related charges. Maaaring may storage o ibang resources na nananatili.</p><p>Sa practice, magandang ugali ang tingnan kung ano mismo ang ginawa mong resource at kung ano ang kailangang i-clean up. Hindi natin kailangang kabisaduhin lahat ng pricing details ngayon; alamin muna kung saan nanggagaling ang responsibility.</p></section><section class="tl-card"><h2>🏗️ Ano ang nangyayari sa ilalim ng service?</h2><p>May data centers ang AWS na may servers at networking equipment. Kapag gumawa ka ng resource, ang service ang nag-uugnay ng request mo sa underlying infrastructure.</p><p>Ang “black box” analogy sa lecture ay para sabihing hindi mo kailangang piliin at kumpunihin ang bawat physical component para magamit ang service. May parts ka pa ring kino-configure, at nag-iiba ang responsibilities ayon sa service.</p></section><section class="tl-card"><h2>🖥️ Example 1: virtual server sa EC2</h2><p>Sa EC2, gumagamit ka ng virtual compute instance. Pumipili ka ng configuration na angkop sa workload, at may kontrol ka sa operating system at software sa instance.</p><p>Parang may workspace kang puwedeng ayusin para sa app mo. Mas marami kang control, kaya may mga maintenance at security tasks ka ring kailangang intindihin sa operating system at application level.</p></section><section class="tl-card"><h2>⚡ Example 2: AWS Lambda</h2><p>Sa Lambda, nagde-deploy ka ng function code at kino-configure kung kailan ito tatakbo. AWS ang nagma-manage ng underlying server infrastructure ng service.</p><p>Hindi ibig sabihin na wala ka nang responsibility: ikaw pa rin ang nag-aalaga sa code, dependencies, permissions, at configuration na kailangan ng function. Ang magandang tanong: alin ang hawak ng service, at alin ang hawak ko?</p></section><section class="tl-card"><h2>🌱 Bakit helpful ang cloud approach?</h2><ul><li>Mas madaling humiling ng resources kaysa mag-procure agad ng sariling hardware.</li><li>May mga paraan para mag-adjust ng capacity ayon sa workload.</li><li>Nababawasan ang direktang pag-aalaga mo sa physical data center hardware.</li><li>May pricing models na nakaugnay sa resource usage—kailangan pa ring bantayan ang gastos.</li></ul><details><summary>Ano ang kaibahan ng EC2 at Lambda sa mental picture natin?</summary><p>Sa EC2, mas direkta kang nagma-manage ng virtual server environment. Sa Lambda, mas nakatuon ka sa function code at execution configuration, habang AWS ang nag-aalaga ng server infrastructure.</p></details><p>Baon natin: totoong infrastructure pa rin ang nasa cloud. Services lang ang paraan natin para gamitin ito. Mas malinaw na ang picture—pahinga muna kung kailangan, bago tumuloy.</p></section><footer>☕ Puwedeng mag-pause at bumalik. Gamitin ang Next kapag handa ka na sa susunod na lesson.</footer></main></body>
 </html>

@@ -1,11 +1,11 @@
 ﻿
 
 <!doctype html>
-<html lang="en">
+<html lang="fil">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>AWS CLF-C02 Study Guide — 04 A World Without Cloud Computing</title>
+  <title>Kung sarili mong data center ang lahat, ano ang trabaho mo? 🏢</title>
   <style>
     :root{
       --bg:#ffffff;
@@ -146,151 +146,9 @@
       ul,li{ break-inside: avoid; page-break-inside: avoid; }
     }
   </style>
+<link rel="stylesheet" href="../code-scroll.css" data-code-scroll-assets>
+<script defer src="../code-scroll.js"></script>
+<link rel="stylesheet" href="../taglish-lesson.css">
 </head>
-<body>
-  <div class="page">
-    <header>
-      <p class="kicker">AWS Certified Cloud Practitioner (CLF-C02) • Getting Started</p>
-      <h1>04 — A World Without Cloud Computing 🏢</h1>
-      <p class="meta">Reviewer / Study Guide (single-column, A4 print-ready)</p>
-    </header>
-
-    <main>
-      <section>
-        <h2>🎯 Lecture Goal</h2>
-        <p>Understand the <strong>advantages and disadvantages</strong> of running your own data center (traditional / on-premise) so you can clearly see why companies move to cloud providers like AWS.</p>
-        <div class="callout">
-          <p><strong>Big idea ✅</strong> Cloud benefits are easier to appreciate when you compare them to the responsibilities of owning and operating your own infrastructure.</p>
-        </div>
-      </section>
-
-      <section>
-        <h2>🌍 Why Every Modern Company Uses IT Resources</h2>
-        <ul>
-          <li>Almost every company today uses IT systems for websites, apps, analytics, and data processing.</li>
-          <li>Even companies that sell physical products (example: car makers) use the cloud for <strong>machine learning</strong>, <strong>analytics</strong>, and <strong>data storage</strong>.</li>
-        </ul>
-        <div class="mini">
-          <p><strong>Example 💡</strong> A car company may need cars to communicate with cloud services to upload driving data and receive software updates.</p>
-        </div>
-      </section>
-
-      <section>
-        <h2>🏢 Option A: Run Your Own Data Center (No Cloud)</h2>
-        <p>In a world without cloud computing, a company may:</p>
-        <ul>
-          <li>Buy servers, storage, networking equipment 🖥️</li>
-          <li>Host them inside its own building(s) (data center) 🏗️</li>
-          <li>Run workloads directly on that hardware</li>
-        </ul>
-      </section>
-
-      <section>
-        <h2>✅ Advantages of Owning Your Own Infrastructure</h2>
-        <ul>
-          <li>🛠️ <strong>Full control</strong> over hardware and physical setup.</li>
-          <li>📍 You know exactly where the computers and data are located (can matter for legal/compliance reasons).</li>
-          <li>🧾 Your data and hardware are not tied to a third-party provider’s business situation.</li>
-        </ul>
-        <div class="callout">
-          <p><strong>Beginner note 💡</strong> These benefits sound attractive, but they come with major operational responsibilities.</p>
-        </div>
-      </section>
-
-      <section>
-        <h2>⚠️ Disadvantages (Why This is Hard and Expensive)</h2>
-        <div class="grid">
-          <div class="mini">
-            <h3>1) Maintenance is your job 🔧</h3>
-            <ul>
-              <li>You maintain servers, networking, power, cooling, and replacements.</li>
-              <li>Costs and complexity grow as you scale beyond “a few machines.”</li>
-            </ul>
-          </div>
-
-          <div class="mini">
-            <h3>2) Capacity planning (long-term) 📊</h3>
-            <ul>
-              <li>You must predict future demand (traffic, requests, data growth).</li>
-              <li>Upgrading is slow: buy hardware, ship it, install it, configure it.</li>
-            </ul>
-          </div>
-
-          <div class="mini">
-            <h3>3) Security of the physical infrastructure 🛡️</h3>
-            <ul>
-              <li>You must protect the facility from disasters (storms, floods) 🌧️</li>
-              <li>You must protect against intrusion or insider threats 🚪</li>
-            </ul>
-          </div>
-
-          <div class="mini">
-            <h3>4) The “too much vs too little” capacity problem ⚖️</h3>
-            <ul>
-              <li>If you have <strong>too little</strong> capacity, you can’t handle spikes (slow site, downtime).</li>
-              <li>If you have <strong>too much</strong> capacity, you pay for idle servers most of the time.</li>
-            </ul>
-            <div class="callout">
-              <p><strong>Simple example 💡</strong> You buy 10 servers “just in case,” but you only need 3 most days—7 servers sit idle while still costing money.</p>
-            </div>
-          </div>
-
-          <div class="mini">
-            <h3>5) Limited locations = latency + disaster risk 🌐</h3>
-            <ul>
-              <li>Most companies have only one/few data center locations.</li>
-              <li>Customers far away may experience higher <strong>latency</strong> (slower response).</li>
-              <li>A major catastrophe in that location can take everything down.</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section>
-        <h2>➡️ Why Companies Move to the Cloud</h2>
-        <ul>
-          <li>Cloud providers can reduce maintenance burden (they manage infrastructure).</li>
-          <li>Cloud resources can be scaled faster (less waiting for hardware purchases).</li>
-          <li>Cloud regions around the world help reduce latency and improve resilience.</li>
-        </ul>
-        <div class="callout">
-          <p><strong>Key takeaway ✅</strong> Cloud computing helps address on-prem problems: maintenance, scaling delays, capacity planning stress, and location limitations.</p>
-        </div>
-      </section>
-
-      <section>
-        <h2>🗂️ Key Terms to Remember</h2>
-        <span class="tag">On-Premise</span>
-        <span class="tag">Data Center</span>
-        <span class="tag">Capacity Planning</span>
-        <span class="tag">Workload Spike</span>
-        <span class="tag">Excess Capacity</span>
-        <span class="tag">Latency</span>
-        <span class="tag">Infrastructure Security</span>
-        <span class="tag">Cloud Provider</span>
-      </section>
-
-      <section>
-        <h2>✅ Quick Self-Check</h2>
-        <div class="qna">
-          <strong>Q1: What is one advantage of owning your own data center?</strong>
-          <p>A: Full control over the physical infrastructure and knowing exactly where data/hardware are located.</p>
-
-          <strong>Q2: Why is capacity planning difficult on-prem?</strong>
-          <p>A: Demand changes, but buying and installing hardware takes time—so you often end up with too much or too little capacity.</p>
-
-          <strong>Q3: What does “latency” mean in this context?</strong>
-          <p>A: The delay users experience when they are far from your data center (slower responses).</p>
-
-          <strong>Q4: Give one reason cloud providers help with disaster risk.</strong>
-          <p>A: They operate across multiple locations/regions, which can reduce reliance on one single site.</p>
-        </div>
-      </section>
-
-      <footer>
-        <p><strong>Print tip:</strong> Use your browser Print dialog and select <strong>A4</strong>. This page uses print CSS for clean margins, readable spacing, and safe word-wrapping.</p>
-      </footer>
-    </main>
-  </div>
-</body>
+<body class="tl-lesson"><main class="tl-page"><header class="tl-hero"><p class="tl-eyebrow">AWS · On-premises at cloud · Taglish lesson</p><h1>Kung sarili mong data center ang lahat, ano ang trabaho mo? 🏢</h1><p>Bago natin pahalagahan ang cloud benefits, tingnan muna ang responsibilities ng sariling infrastructure. Hindi masama ang on-premises setup; may dahilan kung bakit ito pinipili. Ang kailangan natin ay malinaw ang control, gastos, at operational work na kasama nito.</p><div class="tl-tools"><button type="button" onclick="window.print()">Print / Save as PDF</button></div></header><section class="tl-card"><h2>🧩 Kahit anong business, may computing needs</h2><p>Maaaring kailangan ng company ng website, application, analytics, storage, o data processing kahit hindi software ang pangunahing produkto nito. Halimbawa, puwedeng gumamit ng connected services ang car company para sa telemetry at software updates.</p><p>Kung sarili mong data center ang gamit, bibili at mag-ooperate ka ng servers, storage, network equipment, at facilities para sa workloads.</p></section><section class="tl-card"><h2>🛠️ Ano ang kapalit ng mas direktang control?</h2><p>May mas direktang control ka sa physical setup, hardware choices, at lokasyon ng infrastructure. Mahalaga iyon sa ilang operational at data-location requirements.</p><p>Kasama naman sa responsibility ang maintenance, power, cooling, replacement parts, at facility access. Hindi lang application code ang kailangang gumana; kailangan ding gumagana ang pinagpapatakbuhan nito.</p></section><section class="tl-card"><h2>📦 Ang “sobra o kulang” na capacity problem</h2><p>Kailangan mong magplano bago dumating ang actual demand. May oras sa procurement, delivery, installation, at configuration ng hardware.</p><p>Kung bumili ka ng 10 servers pero 3 lang ang gamit sa ordinaryong araw, may 7 na maaaring idle pero may gastos pa rin. Kung kulang naman ang capacity sa peak demand, puwedeng bumagal o hindi makapag-serve ang app.</p><p>Ang capacity planning ay paghahanap ng balance sa pagitan ng sapat na resources at hindi nasasayang na investment.</p></section><section class="tl-card"><h2>🌍 Lokasyon, latency, at resilience</h2><p>Kung malayo ang users sa data center, maaaring madagdagan ang network delay. Kung iisang site lang ang gamit, may mas malaking dependency sa lugar na iyon kapag may power, connectivity, o disaster-related problem.</p><p>Kailangan ding planuhin ang physical protection at recovery. Ang pagkakaroon ng sariling hardware ay hindi automatic na may available nang backup site.</p></section><section class="tl-card"><h2>☁️ Saan pumapasok ang cloud?</h2><p>Sa cloud, may resources at location options na puwedeng gamitin nang hindi ikaw ang bumibili at nag-aalaga ng bawat physical server. Mas may flexibility sa pag-provision at capacity changes, depende sa service at design.</p><p>May trabaho ka pa rin sa application, configuration, security responsibilities, at gastos. Nagbabago ang paghahati ng responsibilities; hindi nawawala ang lahat ng operations.</p><details><summary>Ano ang example ng benefit ng sariling data center?</summary><p>Mas direktang control sa physical infrastructure at setup. Kailangan itong timbangin laban sa maintenance, capacity, at facility responsibilities.</p></details><details><summary>Bakit hindi sapat ang paglipat lang sa cloud para masabing resilient na?</summary><p>Kailangan pa ring mag-design ng redundancy, recovery, at failover. Ang cloud ay nagbibigay ng building blocks; ang application architecture ang nag-uugnay sa kanila.</p></details><p>Baon natin ang tanong: alin ang gusto mong i-manage, at alin ang gusto mong ipagawa sa provider?</p></section><footer>☕ Puwedeng mag-pause at bumalik. Gamitin ang Next kapag handa ka na sa susunod na lesson.</footer></main></body>
 </html>

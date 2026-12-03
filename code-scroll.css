@@ -1,0 +1,33 @@
+/* Shared by standalone lessons, course viewers, and the React dashboard. */
+html body .study-code-box { min-width:0; max-width:100%; margin-block:16px; border:1px solid #34476d; border-radius:12px; overflow:hidden; background:#111a2d; }
+html body .study-code-language { display:block; padding:8px 14px; background:linear-gradient(110deg,#354fa7,#4968cd); color:#fff; font:700 12px/1.5 'Segoe UI',system-ui,sans-serif; letter-spacing:.04em; white-space:normal; overflow-wrap:anywhere; text-transform:uppercase; }
+html body .study-code-box > .study-code-scroll { margin:0 !important; border:0 !important; border-radius:0 !important; background:#111a2d !important; color:#eef3ff !important; padding:16px !important; }
+html body .study-code-box > .study-code-scroll code { background:transparent !important; color:inherit !important; }
+html body .study-code-scroll {
+  box-sizing: border-box !important;
+  display: block !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  white-space: pre !important;
+  overflow-wrap: normal !important;
+  word-break: normal !important;
+  hyphens: none !important;
+  overflow-x: auto !important;
+  scrollbar-width: auto;
+  scrollbar-color: #7b8eaf #e8edf5;
+  tab-size: 2;
+}
+html body .study-code-scroll :is(code,span,b,strong,em,i,a) {
+  white-space: inherit !important;
+  overflow-wrap: normal !important;
+  word-break: normal !important;
+  hyphens: none !important;
+}
+html body .study-code-container { min-width: 0 !important; }
+.study-code-scroll::-webkit-scrollbar { height: 12px; }
+.study-code-scroll::-webkit-scrollbar-track { background: #e8edf5; border-radius: 8px; }
+.study-code-scroll::-webkit-scrollbar-thumb { background: #7b8eaf; border: 2px solid #e8edf5; border-radius: 8px; }
+.study-code-scroll:focus-visible { outline: 3px solid #668bed; outline-offset: 3px; }
+@media print {
+  html body .study-code-scroll,html body .study-code-scroll :is(code,span) { white-space: pre-wrap !important; overflow-wrap: anywhere !important; }
+}
